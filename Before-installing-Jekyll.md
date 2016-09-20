@@ -78,3 +78,30 @@ Now, enter the following on the console (`your_github_usetname` and `your.github
 git config --global user.name "your_github_usetname"
 git config --global user.email your.github@email.com
 ```
+
+For testing, we are going to use a simple, right-weight Jekyll theme called [Arctic Fox Theme](https://github.com/diezcami/arctic-fox-theme/).
+
+Open a terminal and `cd` whereever you want to put temporary files, then type:
+```
+git clone https://github.com/diezcami/arctic-fox-theme/
+```
+Now you will have a folder named `arctic-fox-theme` in the current directly. Go into the directly and start Jekyll.
+```
+cd arctic-fox-theme
+jekyll serve --baseurl ""
+```
+If Jekyll is working, you will see the following outputs on the console (this is an output from Mac OS):
+```
+Configuration file: /Users/*******/Desktop/temp/arctic-fox-theme/_config.yml
+            Source: /Users/*******/Desktop/temp/arctic-fox-theme
+       Destination: /Users/*******/Desktop/temp/arctic-fox-theme/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+                    done in 1.14 seconds.
+ Auto-regeneration: enabled for '/Users/*******/Desktop/temp/arctic-fox-theme'
+Configuration file: /Users/*******/Desktop/temp/arctic-fox-theme/_config.yml
+    Server address: http://127.0.0.1:4000/
+  Server running... press ctrl-c to stop.
+```
+Access to [http://localhost:4000](http://localhost:4000). If you can see the page, then the installation is successful.
+
