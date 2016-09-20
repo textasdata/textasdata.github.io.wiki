@@ -3,9 +3,10 @@ The Text-as-Data website is hosted as a GitHub Page using [Jekyll](https://jekyl
 The steps are:
 
 1. Install git
-1. Install ruby
-1. Install python
+1. Install Ruby
 1. Install Jekyll
+
+(If you want to run a site written in Jekyll 2 and earlier, you also need to install [Node.js](https://nodejs.org/) and Python 2.7. However, Text-as-Data is written in Jekyll 3 so we skip them)
 
 # Mac
 
@@ -28,7 +29,40 @@ xcode-select --install
 ## 2. Install Ruby
 If you keep your Mac OSX up-to-date (or you are using Yosemite or newer), you can use a version of Ruby comes with the OS. Some people prefer to keep the OS version of Ruby as is, and create an additional copy in a user folder. If you want, probably the choice is to use [Homebrew](http://brew.sh/). 
 
-## 3. Install Python
-Basically the same as the previous section. You can use Python coming with the OS, but can install an additional copy.
+# Linux (Ubuntu)
+
+## 1.-3. Install All
+You can just `apt-get` all requirements.
+```
+sudo apt-get install git ruby ruby-dev make gcc 
+```
+
+# Windows
+
+For details see [Run Jekyll on Windows](http://jekyll-windows.juthilo.com/1-ruby-and-devkit/)
+
+
+## 1. Install git
+Download and run [Git for Windows installer](https://git-for-windows.github.io/).
+
+## 2. Install Ruby (and DevKit)
+Install Ruby and DevKit from here: [http://rubyinstaller.org/downloads/](http://rubyinstaller.org/downloads/). Then in the shell window, run:
+```
+cd "RootDirectry of DevKit"
+ruby dk.rb init
+ruby dk.rb install
+```
+
+# Install Jekyll
+Once you get here, the only thing you need is to install a Jekyll gem. On a terminal window, enter the following:
+```
+gem install jekyll 
+```
+Text-as-Data website uses additional Jekyll packages. Install there packages:
+```
+gem install jekyll-feed
+gem install jekyll-sitemap
+```
+Now the installation is complete. Let's test your Jekyll is working.
 
 
