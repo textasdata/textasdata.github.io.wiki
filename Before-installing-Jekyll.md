@@ -53,6 +53,11 @@ ruby dk.rb init
 ruby dk.rb install
 ```
 
+In order to use `watch` function (auto-update of website) of Jekyll on Windows, you need to have a ruby gem called Windows Directory Monitor. To install, enter:
+```
+gem install wdm
+```
+
 # Install Jekyll
 Once you get here, the only thing you need is to install a Jekyll gem. On a terminal window, enter the following:
 ```
@@ -63,6 +68,13 @@ Text-as-Data website uses additional Jekyll packages. Install there packages:
 gem install jekyll-feed
 gem install jekyll-sitemap
 ```
-Now the installation is complete. Let's test your Jekyll is working.
+Now the installation is complete. Let's check if your Jekyll is working.
 
+# Test Jekyll
+Here we clone a simple Jekyll theme and check you can launch it in your local environment. But before starting, if this is the first time for you to run a git command, you need to set up your git user.name and user.email. If don't have github account, please [create an account now](https://github.com/join?source=header) (it's free, you just need an email account). 
 
+Now, enter the following on the console (`your_github_usetname` and `your.github@email.com` have to be replaced with actual info).
+```
+git config --global user.name "your_github_usetname"
+git config --global user.email your.github@email.com
+```
