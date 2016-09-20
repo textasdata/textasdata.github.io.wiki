@@ -6,8 +6,8 @@ This wiki explains how you send your blog post to us. We will accept blog post a
 
 We will explain the step one-by-one:
 
-1. Fork and clone the repository
 2. Set up an environment to run a Jekyll server
+1. Fork and clone the repository
 3. Launch the server
 4. Write your post
 5. Send your post to us
