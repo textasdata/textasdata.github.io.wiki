@@ -1,0 +1,1 @@
+In order to create a new post, the only thing you need to do is to create a markdown file with YAML front matter. There is a template in the 
