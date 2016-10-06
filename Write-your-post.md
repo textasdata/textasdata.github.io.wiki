@@ -43,10 +43,25 @@ kwic(uk2010immigCorpus, "deport", 3)
 
 ## Check your writing
 
+### Check your writing on your GitHub Pages
+Once you finish the 
+
+You can do this by `commit` and `push` function of `git`.
+
+
 
 ### Check your writing locally
-You may find it convenient you can check your post on your browser as you edit. If you install a Jekyll server in your computer, you can. The installation instruction is found [here](https://github.com/textasdata/textasdata.github.io/wiki/Set-up-a-Local-Jekyll-Environment-(optional)).
+You may find it convenient if you can check your post on your browser as you edit. By installing a Jekyll server on your computer, you can. The installation instruction is found [here](https://github.com/textasdata/textasdata.github.io/wiki/Set-up-a-Local-Jekyll-Environment-(optional)).
 
+In order to start the Jekyll server and check your writing
+
+1. Open Terminal
+1. Go to the root directory of `textasdata.github.io` using `cd`
+1. Enter `jekyll serve --baseurl ""`
+1. Go to the URL `http://127.0.0.1:4000/`
+1. Find your post and click READ MORE
+
+The pages are updated in real time and by refreshing your browser you can see the updates.
 
 
 
