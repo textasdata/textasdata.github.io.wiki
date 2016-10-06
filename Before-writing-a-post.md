@@ -1,4 +1,4 @@
-This tutorial explains how to contribute to our blog through the easiest method.
+This tutorial explains what to do before writing your post.
 
 ## 0. Create a GitHub account
 Create a GitHub account from [here](https://github.com/join?source=header-home) if you don't have one. Also, if you want to minimize your work on the console (and if you are a Mac/Windows user), we'd recommend you to download from [Github Desktop](https://desktop.github.com/).
