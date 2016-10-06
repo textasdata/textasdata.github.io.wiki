@@ -24,3 +24,29 @@ tags:
 We can edit other fields later, but we appreciate if you can supply information on `date` and `permalink`.
 Please do not change the value of `layout` field. 
 
+## Edit the body of your post
+Any texts after the YAML front matter become the body of your post. The markdown language is [Github-flavored Markdown](https://help.github.com/categories/writing-on-github/). A quick reference to the markdown is [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
+
+For syntax highlighing of `R`, use the following syntax:
+<pre lang="no-highlight"><code>
+```r
+library(quanteda)
+kwic(uk2010immigCorpus, "deport", 3)
+```
+</code></pre>
+This will produce:
+```r
+library(quanteda)
+kwic(uk2010immigCorpus, "deport", 3)
+```
+
+## Check your writing
+
+
+### Check your writing locally
+You may find it convenient you can check your post on your browser as you edit. If you install a Jekyll server in your computer, you can. The installation instruction is found [here](https://github.com/textasdata/textasdata.github.io/wiki/Set-up-a-Local-Jekyll-Environment-(optional)).
+
+
+
+
