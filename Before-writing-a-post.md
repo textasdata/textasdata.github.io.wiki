@@ -36,10 +36,3 @@ git clone https://github.com/your_github_name/textasdata.github.io.git
 ### 2.2 If you do have "Github Desktop"
 Click "Open in Desktop" and follow the instruction. 
 
-## 3. Write your post
-In order to write a post, the only thing you need to do is to create a new markdown file in the `post/` directory. 
-
-## 4. Check your post in your GitHub Page
-
-
-## 5. Create a new branch and send a pull request
