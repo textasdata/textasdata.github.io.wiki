@@ -2,11 +2,11 @@
 
 Welcome to the Text-as-Data wiki!
 
-This wiki explains how to send your blog post to us. We will accept blog post as a [pull request](https://help.github.com/articles/about-pull-requests/) to the repository of this blog. This repository is hosted on a github using [Jekyll](https://jekyllrb.com/). For you to write a blog post, we expect you to set up a local copy of the repository, run Jekyll locally, and write a blog post in that locally hosted system.
+This wiki explains how to send your blog post to us. We will accept blog post as a [pull request](https://help.github.com/articles/about-pull-requests/) to the repository of this blog. This repository is hosted on a github using [Jekyll](https://jekyllrb.com/). For you to write a blog post, we expect you to fork and clone this, and write a blog post, and send it to us.
 
 We will explain the step one-by-one:
 
-2. Install Jekyll
 1. Fork and clone the repository
-4. Write your post
-5. Send your post to us
+2. Write your post
+3. Submit your post
+
