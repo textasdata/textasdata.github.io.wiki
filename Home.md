@@ -6,7 +6,7 @@ This wiki explains how to send your blog post to us. We will accept blog post as
 
 We will explain the step one-by-one:
 
-1. Fork and clone the repository
-2. Write your post
-3. Submit your post
+1. [Before writing a post](https://github.com/textasdata/textasdata.github.io/wiki/Before-writing-a-post)
+2. [Write your post](https://github.com/textasdata/textasdata.github.io/wiki/Write-your-post)
+3. [Submit your post](https://github.com/textasdata/textasdata.github.io/wiki/Submit-your-post)
 
