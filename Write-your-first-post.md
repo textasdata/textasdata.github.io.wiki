@@ -53,11 +53,11 @@ If you are using a console to use git, here is the steps (make sure that your `u
 1. Save all changes
 1. Commit your changes by entering 
 
-       git commit -a -m "Write some message about the content of change"
+         git commit -a -m "Write some message about the content of change"
 
 1. Push the commit (i.e. upload the changes)
 
-       git push origin master
+         git push origin master
 
 1. Wait for your GitHub Pages regenerated (it usually takes less than a minute)
 1. Go to the GitHub Pages on your browser and check the updates
