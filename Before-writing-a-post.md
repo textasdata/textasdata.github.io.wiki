@@ -15,6 +15,15 @@ If you are new to GitHub and have never used `git`, you may have to install a gi
 
 Now you can see the forked repository on your GitHub page. 
 
+### Publish the page
+Next step is to publish the blog for testing purposes. By publishing the blog, you can check your blog post on your browser. The process is as follows 
+
+1. Go to the forked repository page (which is usually `https://github.com/your_github_name/textasdata.github.io/`)
+1. Click "Settings", scroll down to "GitHub Pages"
+1. Select "master branch" and click "Save"
+Now you will see a message saying "Your site is published at [https://your_github_name.github.io/textasdata.github.io/](https://your_github_name.github.io/textasdata.github.io/)". Click the URL to see if the page exists.
+
+
 
 ## 2. Clone the repository in your local folder
 
@@ -29,31 +38,4 @@ git clone https://github.com/your_github_name/textasdata.github.io.git
 ### 2.2 If you do have "Github Desktop"
 Click "Open in Desktop" and follow the instruction. 
 
-## 3 Create your branch and publish the page
-
-The contribution to our blog will be made as a *pull request*. For that purpose you need to:
-
-1. create your local branch and write a post in it
-2. send a pull request to reflect your change to our blog
-
-This section explain 1.
-### 3.1 Create a branch
-If you are not using GitHub Desktop, followings are steps to create your branch:
-
-1. Open Terminal
-1. Go to the root directory of `textasdata.github.io` using `cd`
-1. Create new branch by typing
-
-          git checkout -b your_branch_name
-
-   `your_branch_name` is arbitrary.
-1. ***
-
-### 3.2 Publish the page
-Next step is to publish the blog for testing purposes. By publishing the blog, you can check your blog post on your browser. The process is as follows 
-
-1. Go to the forked repository page (which is usually `https://github.com/your_github_name/textasdata.github.io/`)
-1. Click "Settings", scroll down to "GitHub Pages"
-1. Select "master branch" and click "Save"
-Now you will see a message saying "Your site is published at [https://your_github_name.github.io/textasdata.github.io/](https://your_github_name.github.io/textasdata.github.io/)". Click the URL to see if the page exists.
 
