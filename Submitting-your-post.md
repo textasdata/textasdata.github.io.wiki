@@ -1,0 +1,19 @@
+## Edit the Contributors page
+
+If this is your first post, you may want to add your profiles to the contributors page of the blog. The page is generated from a markdown file `about/contributors.md`. 
+
+## Send a pull request
+We accept a blog post contribution as a pull request to our `master` branch. The process is: First, you send us a pull request then we merge your update into our blog. Here is how to do that:
+
+1. Make sure that you have committed all changes and pushed them to GitHub.  
+1. Go to your forked repository page, 
+1. Click `Pull request`
+1. On "Open a pull request" page, select the correct base and head
+    1. base fork *textasdata/textasdata.github.io* base *master*, head fork *your_github_name* compare *master*  (or the branch name you've worked on).
+1. Write a message to us (it can be brief but we appreciated it if you could summarize your contribution).
+1. `Create pull request`
+
+
+## Take down the GitHub Page
+
+You have published the fork of the blog as GitHub Pages. To avoid confusion, you need to take down the page. Go to the forked repository page (e.g. `https://github.com/your_github_name/textasdata.github.io/`), click `Settings` then scroll down to `GitHub Pages` and select `None`. (If you have `github-pages` branch in your repository, you cannot select `None`. In that case, delete the `github-pages` branch.)
