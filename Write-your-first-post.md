@@ -43,12 +43,26 @@ kwic(uk2010immigCorpus, "deport", 3)
 
 ## Check your writing
 
+We recommend to check your writing on a web browser while composing the post. There are two ways to do it. 
+
 ### Check your writing on your GitHub Pages
-Once you finish the 
+If you upload your updates to your forked repository, the updates are automatically integrated in your GitHub Pages. You can do this by `commit` and `push` function of `git`.
 
-You can do this by `commit` and `push` function of `git`.
+If you are using a console to use git, here is the steps (make sure that your `user.name` and `user.email` are [appropriately configured](https://help.github.com/articles/setting-your-username-in-git/), use your github mane for `user.name`)
 
+1. Save all changes
+1. Commit your changes by entering 
 
+       git commit -a -m "Write some message about the content of change"
+
+1. Push the commit (i.e. upload the changes)
+
+       git push origin master
+
+1. Wait for your GitHub Pages regenerated (it usually takes less than a minute)
+1. Go to the GitHub Pages on your browser and check the updates
+
+If you are using GitHub Desktop app, `commit` and `push` can be done in the app.
 
 ### Check your writing locally
 You may find it convenient if you can check your post on your browser as you edit. By installing a Jekyll server on your computer, you can. The installation instruction is found [here](https://github.com/textasdata/textasdata.github.io/wiki/Set-up-a-Local-Jekyll-Environment-(optional)).
@@ -58,7 +72,7 @@ In order to start the Jekyll server and check your writing
 1. Open Terminal
 1. Go to the root directory of `textasdata.github.io` using `cd`
 1. Enter `jekyll serve --baseurl ""`
-1. Go to the URL `http://127.0.0.1:4000/`
+1. Go to the URL `http://127.0.0.1:4000/` in your browser
 1. Find your post and click READ MORE
 
 The pages are updated in real time and by refreshing your browser you can see the updates.
