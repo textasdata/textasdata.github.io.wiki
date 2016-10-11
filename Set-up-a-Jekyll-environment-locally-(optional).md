@@ -11,7 +11,7 @@ The steps are:
 # Mac
 
 ## 1. Install `git`
-If you do not have a git environment, the first thing is to install `git`. In order to check whether you have already installed git, type:
+If you do not have a git environment, the first thing is to install `git`. To check whether you have already installed git, type:
 ```
 git --version
 ```
@@ -21,7 +21,7 @@ git version 1.9.3 (Apple Git-50)
 ```
 Then you are good to go.
 
-In Mac, the easiest way to install git is to install Xcode Command Line Tools (CLT). First, download and install Xcode from the App Store ([Link](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)), then in the terminal window, type:
+In Mac, the easiest way to install git is to install Xcode Command Line Tools (CLT). First, download and install Xcode from the App Store ([Link](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)), then in the console, type:
 ```
 xcode-select --install
 ```
