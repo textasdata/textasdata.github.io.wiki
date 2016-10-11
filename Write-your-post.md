@@ -76,5 +76,5 @@ In order to start the Jekyll server and check your writing:
 
 By default, Jekyll server is running on a "watch" mode, which means that the pages are regenerated in real time while editing and by refreshing your browser you can see the updates.
 
-
+Once you finish writing and checking, you can now [submit a post](https://github.com/textasdata/textasdata.github.io/wiki/Submit-your-post).
 
