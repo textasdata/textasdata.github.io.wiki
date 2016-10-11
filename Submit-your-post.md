@@ -20,3 +20,5 @@ Here is how to do that:
 ## Take down the GitHub Page
 
 You have published the fork of the blog as GitHub Pages and the page is publically available to anyone. To avoid confusion, you need to take down the page. Go to the forked repository page (e.g. `https://github.com/your_github_name/textasdata.github.io/`), click `Settings` then scroll down to `GitHub Pages` and select `None`. (If you have `github-pages` branch in your repository, you cannot select `None`. In that case, delete the `github-pages` branch.)
+
+This is it. You now wait for hearing from GitHub about our acceptance of your pull request. If you have a fancy for writing more posts, please follow [this instuction](https://github.com/textasdata/textasdata.github.io/wiki/Make-more-contributions).
